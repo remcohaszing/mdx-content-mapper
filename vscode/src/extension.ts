@@ -43,7 +43,7 @@ export async function activate(context: ExtensionContext): Promise<undefined> {
 
     disposable = api.registerContentMappers(`${packageJSON.publisher}.${packageJSON.name}`, [
       {
-        extensions: ['.mdx'],
+        extensions: typescript.contentMapper.extensions,
         inferredProjectContribution: {
           manifest: {
             name,
